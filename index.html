@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gridfinity Case Forge</title>
+  <meta name="description" content="Design a rugged 3D-printable case with a built-in Gridfinity baseplate and export it as 3MF." />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/index-DY93sVdB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-iYv84Bga.css">
+</head>
+<body>
+  <aside class="panel">
+    <header><h1>Gridfinity Case Forge</h1><button id="lang" class="text-btn" type="button"></button></header>
+    <form id="controls" autocomplete="off"></form>
+    <footer><button id="reset" class="text-btn" type="button" data-t="reset"></button><a class="text-btn" href="./licenses.txt" target="_blank" rel="noopener" data-t="credits"></a></footer>
+  </aside>
+  <main>
+    <canvas id="view"></canvas>
+    <div class="views" role="group" id="views"></div>
+    <div id="busy" role="status" data-t="busy" hidden></div>
+    <section class="dock">
+      <div id="warnings" role="alert"></div>
+      <dl id="sizes"></dl>
+      <button id="export" type="button" disabled><strong data-t="export"></strong><span id="export-info"></span></button>
+    </section>
+  </main>
+</body>
+</html>
